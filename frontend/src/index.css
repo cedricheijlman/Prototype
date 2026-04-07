@@ -1,0 +1,36 @@
+:root {
+  --text: #4a5568;
+  --text-h: #1a202c;
+  --text-muted: #718096;
+  --bg: #f0f2f5;
+  --surface: #ffffff;
+  --page-bg: #e9ecef;
+  --border: #dee2e6;
+  --green: #28a745;
+  --navy: #1c2b3d;
+  --avatar-purple: #6f42c1;
+  --dashboard-card-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
+  --chat-bg: #f1f3f5;
+  --user-bubble: #e8f5e9;
+
+  --sans: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
+
+  font: 16px/1.5 var(--sans);
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
